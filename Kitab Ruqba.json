@@ -1,75 +1,173 @@
 {
-    "kategori": "Kitab Ruqba",
+  "kategori": "Kitab Ruqba",
   "hadits": [
     {
-                "number": 3646,
-                "arab": "أَخْبَرَنَا هِلَالُ بْنُ الْعَلَاءِ قَالَ حَدَّثَنَا أَبِي قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ وَهُوَ ابْنُ عَمْرٍو عَنْ سُفْيَانَ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ عَنْ زَيْدِ بْنِ ثَابِتٍعَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الرُّقْبَى جَائِزَةٌ",
-                "id": "Telah mengabarkan kepada kami [Hilal bin Al 'Ala] berkata; telah menceritakan kepada kami [ayahku] berkata; telah menceritakan kepada kami ['Ubaidullah] -yaitu Ibnu 'Amru- dari [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] darii [Zaid bin Tsabit] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Ruqba itu dibolehkan.\" "
-            },
-            {
-                "number": 3647,
-                "arab": "أَخْبَرَنِي مُحَمَّدُ بْنُ عَلِيِّ بْنِ مَيْمُونٍ قَالَ حَدَّثَنَا مُحَمَّدٌ وَهُوَ ابْنُ يُوسُفَ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ عَنْ رَجُلٍ عَنْ زَيْدِ بْنِ ثَابِتٍأَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ جَعَلَ الرُّقْبَى لِلَّذِي أُرْقِبَهَا",
-                "id": "Telah mengabarkan kepada kami [Muhammad bin Ali bin Maimun] berkata; telah menceritakan kepada kami [Muhammad] -yaitu Ibnu Yusuf- berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] dari [seorang laki-laki] dari [Zaid bin Tsabit], bahwa Nabi shallallahu 'alaihi wasallam menjadikan ruqba untuk orang yang diberinya.\" "
-            },
-            {
-                "number": 3648,
-                "arab": "أَخْبَرَنَا زَكَرِيَّا بْنُ يَحْيَى قَالَ حَدَّثَنَا عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ لَعَلَّهُ عَنْ ابْنِ عَبَّاسٍ قَالَلَا رُقْبَى فَمَنْ أُرْقِبَ شَيْئًا فَهُوَ سَبِيلُ الْمِيرَاثِ",
-                "id": "Telah mengabarkan kepada kami [Zakaria bin Yahya] berkata; telah menceritakan kepada kami [Abdul Jabbar bin Al 'Ala] berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] kemungkinan dari [Ibnu Abbas] ia berkata, \"Tidak ada ruqba. Barangsiapa diberi sesuatu dengan system ruqba maka hal itu adalah jalan warisan.\" "
-            },
-            {
-                "number": 3649,
-                "arab": "أَخْبَرَنِي مُحَمَّدُ بْنُ وَهْبٍ قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ قَالَ حَدَّثَنِي أَبُو عَبْدِ الرَّحِيمِ قَالَ حَدَّثَنِي زَيْدٌ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍعَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا تُرْقِبُوا أَمْوَالَكُمْ فَمَنْ أَرْقَبَ شَيْئًا فَهُوَ لِمَنْ أُرْقِبَهُ",
-                "id": "Telah mengabarkan kepada kami [Muhammad bin Wahb] berkata; telah menceritakan kepada kami [Muhammad bin Salamah] berkata; telah menceritakan kepadaku [Abu Abdurrahim] berkata; telah menceritakan kepadaku [Zaid] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] dari Rasulullah shallallahu 'alaihi wasallam, beliau bersabda: \"Janganlah memberikan harta kalian dengan system ruqba, barangsiapa memberikan sesuatu dengan system ruqba maka sesuatu tersebut untuk orang yang diberi.\" "
-            },
-            {
-                "number": 3650,
-                "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ حَرْبٍ قَالَ حَدَّثَنَا أَبُو مُعَاوِيَةَ عَنْ حَجَّاجٍ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسِ قَالَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعُمْرَى جَائِزَةٌ لِمَنْ أُعْمِرَهَا وَالرُّقْبَى جَائِزَةٌ لِمَنْ أُرْقِبَهَا وَالْعَائِدُ فِي هِبَتِهِ كَالْعَائِدِ فِي قَيْئِهِ",
-                "id": "Telah mengabarkan kepada kami [Ahmad bin Harb] berkata; telah menceritakan kepada kami [Abu Mu'awiyah] dari [Hajjaj] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"Umra adalah diperbolehkan bagi orang yang diberinya dan ruqba diperbolehkan bagi orang yang diberinya, dan orang yang mengambil kembali pemberiannya seperti orang yang memakan kembali muntahannya.\" "
-            },
-            {
-                "number": 3651,
-                "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ قَالَ حَدَّثَنَا يَحْيَى قَالَ حَدَّثَنَا سُفْيَانُ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍ قَالَالْعُمْرَى وَالرُّقْبَى سَوَاءٌ",
-                "id": "Telah mengabarkan kepada kami [Muhammad bin Basysyar] berkata; telah menceritakan kepada kami [Yahya] berkata; telah menceritakan kepada kami [Sufyan] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] berkata, \"'Umra dan Ruqba adalah sama.\" "
-            },
-            {
-                "number": 3652,
-                "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ قَالَ حَدَّثَنَا يَعْلَى قَالَ حَدَّثَنَا سُفْيَانُ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍ قَالَلَا تَحِلُّ الرُّقْبَى وَلَا الْعُمْرَى فَمَنْ أُعْمِرَ شَيْئًا فَهُوَ لَهُ وَمَنْ أُرْقِبَ شَيْئًا فَهُوَ لَهُ",
-                "id": "Telah mengabarkan kepada kami [Ahmad bin Sulaiman] berkata; telah menceritakan kepada kami [Ya'la] berkata; telah menceritakan kepada kami [Sufyan] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] berkata, \"Tidak halal Ruqba dan 'Umra, barangsiapa yang diberi sesuatu dengan system 'Umra maka sesuatu tersebut menjadi miliknya. Dan barangsiapa diberi sesuatu dengan system Ruqba maka sesuatu tersebut adalah miliknya.\" "
-            },
-            {
-                "number": 3653,
-                "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ قَالَ حَدَّثَنَا حَجَّاجٌ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍ قَالَلَا تَصْلُحُ الْعُمْرَى وَلَا الرُّقْبَى فَمَنْ أَعْمَرَ شَيْئًا أَوْ أَرْقَبَهُ فَإِنَّهُ لِمَنْ أُعْمِرَهُ وَأُرْقِبَهُ حَيَاتَهُ وَمَوْتَهُأَرْسَلَهُ حَنْظَلَةُ",
-                "id": "Telah mengabarkan kepada kami [Ahmad bin Sulaiman] berkata; telah menceritakan kepada kami [Muhammad bin Bisyr] berkata; telah menceritakan kepada kami [Hajjaj] dari [Abu Az Zubair] dari [Thawus] dari Ibnu Abbas berkata, \"Tidak layak 'Umra dan Ruqba, barangsiapa yang diberi sesuatu dengan system Umra atau Ruqba maka sesuatu tersebut milik orang yang diberi, disaat ia hidup dan matinya.\" Hadits tersebut dimursalkan oleh Hanzhalah. "
-            },
-            {
-                "number": 3654,
-                "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ حَاتِمٍ قَالَ أَنْبَأَنَا حِبَّانُ قَالَ حَدَّثَنَا عَبْدُ اللَّهِ عَنْ حَنْظَلَةَ أَنَّهُ سَمِعَ طَاوُسًا يَقُولُقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا تَحِلُّ الرُّقْبَى فَمَنْ أُرْقِبَ رُقْبَى فَهُوَ سَبِيلُ الْمِيرَاثِ",
-                "id": "Telah mengabarkan kepada kami [Muhammad bin Hatim] berkata; telah memberitakan kepada kami [Hibban] berkata; telah menceritakan kepada kami [Abdullah] dari [Hanzhalah] bahwa ia telah mendengar [Thawus] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"Tidak halal Ruqba, maka barangsiapa yang diberi dengan system ruqba maka itu adalah jalan warisan.\" "
-            },
-            {
-                "number": 3655,
-                "arab": "أَخْبَرَنِي عَبْدَةُ بْنُ عَبْدِ الرَّحِيمِ عَنْ وَكِيعٍ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ عَنْ زَيْدِ بْنِ ثَابِتٍ قَالَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعُمْرَى مِيرَاثٌ",
-                "id": "Telah mengabarkan kepada kami ['Abdah bin Abdurrahim] dari [Waki'] berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] dari [Zaid bin Tsabit] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"'Umra adalah warisan.\" "
-            },
-            {
-                "number": 3656,
-                "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ يَزِيدَ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ طَاوُسٍ عَنْ أَبِيهِ عَنْ حُجْرٍ الْمَدَرِيِّ عَنْ زَيْدٍ قَالَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعُمْرَى لِلْوَارِثِ",
-                "id": "Telah mengabarkan kepada kami [Muhammad bin Abdullah bin Yazid] berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Thawus] dari [ayahnya] dari [Hujr Al Madari] dari [Zaid] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"'Umra adalah untuk pewaris.\" "
-            },
-            {
-                "number": 3657,
-                "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عُبَيْدٍ قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ عَنْ مَعْمَرٍ عَنْ ابْنِ طَاوُسٍ عَنْ أَبِيهِ عَنْ حُجْرٍ الْمَدَرِيِّ عَنْ زَيْدِ بْنِ ثَابِتٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْعُمْرَى جَائِزَةٌ",
-                "id": "Telah mengabarkan kepada kami Muhammad bin 'Ubaid berkata: telah menceritakan kepada kami Abdullah bin Al Mubarak dari Ma'mar dari Ibnu Thawus dari ayahnya dari Hujr Al Madari dari Zaid bin Tsabit dari Nabi shallallahu 'alaihi wa sallam, beliau bersabda: \"'Umra adalah boleh.\""
-            },
-            {
-                "number": 3658,
-                "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عُبَيْدٍ عَنْ ابْنِ الْمُبَارَكِ عَنْ مَعْمَرٍ عَنْ عَمْرِو بْنِ دِينَارٍ عَنْ طَاوُسٍ عَنْ زَيْدِ بْنِ ثَابِتٍعَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْعُمْرَى لِلْوَارِثِ",
-                "id": "Telah mengabarkan kepada kami [Muhammad bin 'Ubaid] dari [Ibnu Al Mubarak] dari [Ma'mar] dari ['Amru bin Dinar] dari [Thawus] dari [Zaid bin Tsabit] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"'Umra adalah untuk pewaris.\" "
-            },
-            {
-                "number": 3659,
-                "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ حَاتِمٍ قَالَ أَنْبَأَنَا حِبَّانُ قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ عَنْ مَعْمَرٍ قَالَ سَمِعْتُ عَمْرَو بْنَ دِينَارٍ يُحَدِّثُ عَنْ طَاوُسٍ عَنْ حُجْرٍ الْمَدَرِيِّ عَنْ زَيْدِ بْنِ ثَابِتٍأَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْعُمْرَى لِلْوَارِثِ وَاللَّهُ أَعْلَمُ",
-                "id": "Telah mengabarkan kepada kami [Muhammad bin Hatim] berkata; telah memberitakan kepada kami [Hibban] berkata; telah memberitakan kepada kami [Abdullah] dari [Ma'mar] berkata; aku mendengar ['Amru bin Dinar] menceritakan dari [Thawus] dari [Hujr Al Madari] dari [Zaid bin Tsabit], bahwa Rasulullah shallallahu 'alaihi wasallam bersabda: \"'Umra adalah untuk pewaris.\" Wallahu a'lam. "
-            }
+      "number": 3646,
+      "arab": "أَخْبَرَنَا هِلَالُ بْنُ الْعَلَاءِ قَالَ حَدَّثَنَا أَبِي قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ وَهُوَ ابْنُ عَمْرٍو عَنْ سُفْيَانَ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ عَنْ زَيْدِ بْنِ ثَابِتٍعَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الرُّقْبَى جَائِزَةٌ",
+      "id": "Telah mengabarkan kepada kami [Hilal bin Al 'Ala] berkata; telah menceritakan kepada kami [ayahku] berkata; telah menceritakan kepada kami ['Ubaidullah] -yaitu Ibnu 'Amru- dari [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] darii [Zaid bin Tsabit] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Ruqba itu dibolehkan.\" ",
+      "en": "[Hilal bin Al 'Ala] informed us, he said; [ayahku] narrated to us, he said; ['Ubaidullah] narrated to us - that is Ibnu 'Amru - from [Sufyan] from [Ibnu Abu Najih] from [Thawus] from [Zaid bin Tsabit] from the Prophet, peace and blessings of Allah be upon him, he said: \"Ruqba is permissible.\"",
+      "ja": "[Hilal bin Al 'Ala]が私たちに伝え、彼は言った。[ayahku]が私たちに語り、彼は言った。['Ubaidullah]が私たちに語った。すなわちIbnu 'Amruである。[Sufyan]から[Ibnu Abu Najih]から[Thawus]から[Zaid bin Tsabit]から預言者（アッラーの平安と祝福あれ）から、彼は言った。「ルクバーは許される。」",
+      "ko": "[Hilal bin Al 'Ala]가 우리에게 알려주었고, 그가 말했다. [ayahku]가 우리에게 전했고, 그가 말했다. ['Ubaidullah]가 우리에게 전했는데, 즉 Ibnu 'Amru이다. [Sufyan]로부터 [Ibnu Abu Najih]로부터 [Thawus]로부터 [Zaid bin Tsabit]로부터 예언자(알라의 평화와 축복이 그에게 있기를)로부터, 그가 말했다. \"루크바는 허용된다.\"",
+      "zh": "[Hilal bin Al 'Ala]告诉我们，他说；[ayahku]讲述给我们，他说；['Ubaidullah]讲述给我们——即Ibnu 'Amru——从[Sufyan]从[Ibnu Abu Najih]从[Thawus]从[Zaid bin Tsabit]从先知（愿真主赐他平安与祝福）传来，他说：“鲁格巴是允许的。”",
+      "fr": "[Hilal bin Al 'Ala] nous a informés, il a dit ; [ayahku] nous a raconté, il a dit ; ['Ubaidullah] nous a raconté — c'est-à-dire Ibnu 'Amru — de [Sufyan] de [Ibnu Abu Najih] de [Thawus] de [Zaid bin Tsabit] du Prophète, que la paix et les bénédictions d'Allah soient sur lui, il a dit : « La ruqba est permise. »",
+      "de": "[Hilal bin Al 'Ala] hat uns berichtet, er sagte; [ayahku] hat uns erzählt, er sagte; ['Ubaidullah] hat uns erzählt – das heißt Ibnu 'Amru – von [Sufyan] von [Ibnu Abu Najih] von [Thawus] von [Zaid bin Tsabit] vom Propheten, Allahs Frieden und Segen seien auf ihm, er sagte: „Ruqba ist erlaubt.“",
+      "it": "[Hilal bin Al 'Ala] ci ha informati, disse; [ayahku] ci ha narrato, disse; ['Ubaidullah] ci ha narrato — cioè Ibnu 'Amru — da [Sufyan] da [Ibnu Abu Najih] da [Thawus] da [Zaid bin Tsabit] dal Profeta, la pace e le benedizioni di Allah siano su di lui, disse: «La ruqba è permessa.»"
+    },
+    {
+      "number": 3647,
+      "arab": "أَخْبَرَنِي مُحَمَّدُ بْنُ عَلِيِّ بْنِ مَيْمُونٍ قَالَ حَدَّثَنَا مُحَمَّدٌ وَهُوَ ابْنُ يُوسُفَ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ عَنْ رَجُلٍ عَنْ زَيْدِ بْنِ ثَابِتٍأَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ جَعَلَ الرُّقْبَى لِلَّذِي أُرْقِبَهَا",
+      "id": "Telah mengabarkan kepada kami [Muhammad bin Ali bin Maimun] berkata; telah menceritakan kepada kami [Muhammad] -yaitu Ibnu Yusuf- berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] dari [seorang laki-laki] dari [Zaid bin Tsabit], bahwa Nabi shallallahu 'alaihi wasallam menjadikan ruqba untuk orang yang diberinya.\" ",
+      "en": "[Muhammad bin Ali bin Maimun] informed us, he said; [Muhammad] narrated to us - that is Ibnu Yusuf - he said; [Sufyan] narrated to us from [Ibnu Abu Najih] from [Thawus] from [seorang laki-laki] from [Zaid bin Tsabit], that the Prophet, peace and blessings of Allah be upon him, made ruqba belong to the one to whom it was given.",
+      "ja": "[Muhammad bin Ali bin Maimun]が私たちに伝え、彼は言った。[Muhammad]が私たちに語った。すなわちIbnu Yusufである。彼は言った。[Sufyan]が私たちに語った。[Ibnu Abu Najih]から[Thawus]から[seorang laki-laki]から[Zaid bin Tsabit]から、預言者（アッラーの平安と祝福あれ）がルクバーを、それを与えられた者のものとした。",
+      "ko": "[Muhammad bin Ali bin Maimun]가 우리에게 알려주었고, 그가 말했다. [Muhammad]가 우리에게 전했는데, 즉 Ibnu Yusuf이다. 그가 말했다. [Sufyan]가 우리에게 전했는데, [Ibnu Abu Najih]로부터 [Thawus]로부터 [seorang laki-laki]로부터 [Zaid bin Tsabit]로부터, 예언자(알라의 평화와 축복이 그에게 있기를)가 루크바를 그것을 받은 사람의 것으로 정했다.",
+      "zh": "[Muhammad bin Ali bin Maimun]告诉我们，他说；[Muhammad]讲述给我们——即Ibnu Yusuf——他说；[Sufyan]讲述给我们，从[Ibnu Abu Najih]从[Thawus]从[seorang laki-laki]从[Zaid bin Tsabit]传来，先知（愿真主赐他平安与祝福）把鲁格巴定为归被赠予者所有。",
+      "fr": "[Muhammad bin Ali bin Maimun] nous a informés, il a dit ; [Muhammad] nous a raconté — c'est-à-dire Ibnu Yusuf — il a dit ; [Sufyan] nous a raconté de [Ibnu Abu Najih] de [Thawus] de [seorang laki-laki] de [Zaid bin Tsabit], que le Prophète, que la paix et les bénédictions d'Allah soient sur lui, a fait que la ruqba revienne à celui à qui elle a été donnée.",
+      "de": "[Muhammad bin Ali bin Maimun] hat uns berichtet, er sagte; [Muhammad] hat uns erzählt – das heißt Ibnu Yusuf – er sagte; [Sufyan] hat uns erzählt von [Ibnu Abu Najih] von [Thawus] von [seorang laki-laki] von [Zaid bin Tsabit], dass der Prophet, Allahs Frieden und Segen seien auf ihm, die Ruqba demjenigen zugesprochen hat, dem sie gegeben wurde.",
+      "it": "[Muhammad bin Ali bin Maimun] ci ha informati, disse; [Muhammad] ci ha narrato — cioè Ibnu Yusuf — disse; [Sufyan] ci ha narrato da [Ibnu Abu Najih] da [Thawus] da [seorang laki-laki] da [Zaid bin Tsabit], che il Profeta, la pace e le benedizioni di Allah siano su di lui, ha stabilito che la ruqba spetti a colui al quale è stata data."
+    },
+    {
+      "number": 3648,
+      "arab": "أَخْبَرَنَا زَكَرِيَّا بْنُ يَحْيَى قَالَ حَدَّثَنَا عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ لَعَلَّهُ عَنْ ابْنِ عَبَّاسٍ قَالَلَا رُقْبَى فَمَنْ أُرْقِبَ شَيْئًا فَهُوَ سَبِيلُ الْمِيرَاثِ",
+      "id": "Telah mengabarkan kepada kami [Zakaria bin Yahya] berkata; telah menceritakan kepada kami [Abdul Jabbar bin Al 'Ala] berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] kemungkinan dari [Ibnu Abbas] ia berkata, \"Tidak ada ruqba. Barangsiapa diberi sesuatu dengan system ruqba maka hal itu adalah jalan warisan.\" ",
+      "en": "[Zakaria bin Yahya] informed us, he said; [Abdul Jabbar bin Al 'Ala] narrated to us, he said; [Sufyan] narrated to us from [Ibnu Abu Najih] from [Thawus], possibly from [Ibnu Abbas], he said, \"There is no ruqba. Whoever is given something under the ruqba system, it is a path of inheritance.\"",
+      "ja": "[Zakaria bin Yahya]が私たちに伝え、彼は言った。[Abdul Jabbar bin Al 'Ala]が私たちに語り、彼は言った。[Sufyan]が私たちに語った。[Ibnu Abu Najih]から[Thawus]から、おそらく[Ibnu Abbas]から、彼は言った。「ルクバーはない。ルクバーの方式で何かを与えられた者は、それは相続の道である。」",
+      "ko": "[Zakaria bin Yahya]가 우리에게 알려주었고, 그가 말했다. [Abdul Jabbar bin Al 'Ala]가 우리에게 전했고, 그가 말했다. [Sufyan]가 우리에게 전했는데, [Ibnu Abu Najih]로부터 [Thawus]로부터, 아마도 [Ibnu Abbas]로부터, 그가 말했다. \"루크바는 없다. 루크바 방식으로 무언가를 받은 사람은, 그것은 상속의 길이다.\"",
+      "zh": "[Zakaria bin Yahya]告诉我们，他说；[Abdul Jabbar bin Al 'Ala]讲述给我们，他说；[Sufyan]讲述给我们，从[Ibnu Abu Najih]从[Thawus]传来，可能从[Ibnu Abbas]传来，他说：“没有鲁格巴。凡以鲁格巴方式获赠某物者，它就是一条继承之路。”",
+      "fr": "[Zakaria bin Yahya] nous a informés, il a dit ; [Abdul Jabbar bin Al 'Ala] nous a raconté, il a dit ; [Sufyan] nous a raconté de [Ibnu Abu Najih] de [Thawus], peut-être de [Ibnu Abbas], il a dit : « Il n'y a pas de ruqba. Quiconque reçoit quelque chose selon le système de la ruqba, c'est une voie d'héritage. »",
+      "de": "[Zakaria bin Yahya] hat uns berichtet, er sagte; [Abdul Jabbar bin Al 'Ala] hat uns erzählt, er sagte; [Sufyan] hat uns erzählt von [Ibnu Abu Najih] von [Thawus], möglicherweise von [Ibnu Abbas], er sagte: „Es gibt keine Ruqba. Wem etwas im System der Ruqba gegeben wird, das ist ein Weg der Erbschaft.“",
+      "it": "[Zakaria bin Yahya] ci ha informati, disse; [Abdul Jabbar bin Al 'Ala] ci ha narrato, disse; [Sufyan] ci ha narrato da [Ibnu Abu Najih] da [Thawus], forse da [Ibnu Abbas], disse: «Non c'è ruqba. Chiunque riceva qualcosa con il sistema della ruqba, essa è una via di eredità.»"
+    },
+    {
+      "number": 3649,
+      "arab": "أَخْبَرَنِي مُحَمَّدُ بْنُ وَهْبٍ قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ قَالَ حَدَّثَنِي أَبُو عَبْدِ الرَّحِيمِ قَالَ حَدَّثَنِي زَيْدٌ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍعَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا تُرْقِبُوا أَمْوَالَكُمْ فَمَنْ أَرْقَبَ شَيْئًا فَهُوَ لِمَنْ أُرْقِبَهُ",
+      "id": "Telah mengabarkan kepada kami [Muhammad bin Wahb] berkata; telah menceritakan kepada kami [Muhammad bin Salamah] berkata; telah menceritakan kepadaku [Abu Abdurrahim] berkata; telah menceritakan kepadaku [Zaid] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] dari Rasulullah shallallahu 'alaihi wasallam, beliau bersabda: \"Janganlah memberikan harta kalian dengan system ruqba, barangsiapa memberikan sesuatu dengan system ruqba maka sesuatu tersebut untuk orang yang diberi.\" ",
+      "en": "[Muhammad bin Wahb] informed us, he said; [Muhammad bin Salamah] narrated to us, he said; [Abu Abdurrahim] narrated to me, he said; [Zaid] narrated to me from [Abu Az Zubair] from [Thawus] from [Ibnu Abbas] from the Messenger of Allah, peace and blessings of Allah be upon him, he said: \"Do not give your wealth under the ruqba system; whoever gives something under the ruqba system, that thing belongs to the one who was given it.\"",
+      "ja": "[Muhammad bin Wahb]が私たちに伝え、彼は言った。[Muhammad bin Salamah]が私たちに語り、彼は言った。[Abu Abdurrahim]が私に語り、彼は言った。[Zaid]が私に語った。[Abu Az Zubair]から[Thawus]から[Ibnu Abbas]からアッラーの使者（アッラーの平安と祝福あれ）から、彼は言った。「あなたがたの財産をルクバーの方式で与えてはならない。ルクバーの方式で何かを与える者は、その物は与えられた者のものとなる。」",
+      "ko": "[Muhammad bin Wahb]가 우리에게 알려주었고, 그가 말했다. [Muhammad bin Salamah]가 우리에게 전했고, 그가 말했다. [Abu Abdurrahim]가 나에게 전했고, 그가 말했다. [Zaid]가 나에게 전했는데, [Abu Az Zubair]로부터 [Thawus]로부터 [Ibnu Abbas]로부터 알라의 사자(알라의 평화와 축복이 그에게 있기를)로부터, 그가 말했다. \"너희의 재산을 루크바 방식으로 주지 말라. 루크바 방식으로 무언가를 주는 사람은, 그 물건은 그것을 받은 사람의 것이다.\"",
+      "zh": "[Muhammad bin Wahb]告诉我们，他说；[Muhammad bin Salamah]讲述给我们，他说；[Abu Abdurrahim]讲述给我，他说；[Zaid]讲述给我，从[Abu Az Zubair]从[Thawus]从[Ibnu Abbas]从真主的使者（愿真主赐他平安与祝福）传来，他说：“不要以鲁格巴方式赠送你们的财产；凡以鲁格巴方式赠送某物者，该物归被赠予者所有。”",
+      "fr": "[Muhammad bin Wahb] nous a informés, il a dit ; [Muhammad bin Salamah] nous a raconté, il a dit ; [Abu Abdurrahim] m'a raconté, il a dit ; [Zaid] m'a raconté de [Abu Az Zubair] de [Thawus] de [Ibnu Abbas] du Messager d'Allah, que la paix et les bénédictions d'Allah soient sur lui, il a dit : « Ne donnez pas vos biens selon le système de la ruqba ; quiconque donne quelque chose selon le système de la ruqba, cette chose appartient à celui à qui elle a été donnée. »",
+      "de": "[Muhammad bin Wahb] hat uns berichtet, er sagte; [Muhammad bin Salamah] hat uns erzählt, er sagte; [Abu Abdurrahim] hat mir erzählt, er sagte; [Zaid] hat mir erzählt von [Abu Az Zubair] von [Thawus] von [Ibnu Abbas] vom Gesandten Allahs, Allahs Frieden und Segen seien auf ihm, er sagte: „Gebt euer Vermögen nicht im System der Ruqba; wer etwas im System der Ruqba gibt, dem gehört die Sache demjenigen, dem sie gegeben wurde.“",
+      "it": "[Muhammad bin Wahb] ci ha informati, disse; [Muhammad bin Salamah] ci ha narrato, disse; [Abu Abdurrahim] mi ha narrato, disse; [Zaid] mi ha narrato da [Abu Az Zubair] da [Thawus] da [Ibnu Abbas] dal Messaggero di Allah, la pace e le benedizioni di Allah siano su di lui, disse: «Non date i vostri beni con il sistema della ruqba; chiunque dia qualcosa con il sistema della ruqba, quella cosa appartiene a colui al quale è stata data.»"
+    },
+    {
+      "number": 3650,
+      "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ حَرْبٍ قَالَ حَدَّثَنَا أَبُو مُعَاوِيَةَ عَنْ حَجَّاجٍ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسِ قَالَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعُمْرَى جَائِزَةٌ لِمَنْ أُعْمِرَهَا وَالرُّقْبَى جَائِزَةٌ لِمَنْ أُرْقِبَهَا وَالْعَائِدُ فِي هِبَتِهِ كَالْعَائِدِ فِي قَيْئِهِ",
+      "id": "Telah mengabarkan kepada kami [Ahmad bin Harb] berkata; telah menceritakan kepada kami [Abu Mu'awiyah] dari [Hajjaj] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"Umra adalah diperbolehkan bagi orang yang diberinya dan ruqba diperbolehkan bagi orang yang diberinya, dan orang yang mengambil kembali pemberiannya seperti orang yang memakan kembali muntahannya.\" ",
+      "en": "[Ahmad bin Harb] informed us, he said; [Abu Mu'awiyah] narrated to us from [Hajjaj] from [Abu Az Zubair] from [Thawus] from [Ibnu Abbas], he said, \"The Messenger of Allah, peace and blessings of Allah be upon him, said: 'Umra is permissible for the one to whom it was given, and ruqba is permissible for the one to whom it was given, and the one who takes back his gift is like the one who eats back his vomit.\"",
+      "ja": "[Ahmad bin Harb]が私たちに伝え、彼は言った。[Abu Mu'awiyah]が私たちに語った。[Hajjaj]から[Abu Az Zubair]から[Thawus]から[Ibnu Abbas]から、彼は言った。「アッラーの使者（アッラーの平安と祝福あれ）は言った。『ウムラーは与えられた者に許され、ルクバーは与えられた者に許される。そして自分の贈り物を取り戻す者は、自分の嘔吐物を食べ直す者のようである。』」",
+      "ko": "[Ahmad bin Harb]가 우리에게 알려주었고, 그가 말했다. [Abu Mu'awiyah]가 우리에게 전했는데, [Hajjaj]로부터 [Abu Az Zubair]로부터 [Thawus]로부터 [Ibnu Abbas]로부터, 그가 말했다. \"알라의 사자(알라의 평화와 축복이 그에게 있기를)가 말했다. '움라는 그것을 받은 사람에게 허용되고, 루크바는 그것을 받은 사람에게 허용되며, 자신의 선물을 되찾는 사람은 자신의 토사물을 다시 먹는 사람과 같다.'\"",
+      "zh": "[Ahmad bin Harb]告诉我们，他说；[Abu Mu'awiyah]讲述给我们，从[Hajjaj]从[Abu Az Zubair]从[Thawus]从[Ibnu Abbas]传来，他说：“真主的使者（愿真主赐他平安与祝福）说：'欧姆拉对被赠予者是允许的，鲁格巴对被赠予者是允许的，而收回自己赠物的人，如同吃回自己呕吐物的人。'”",
+      "fr": "[Ahmad bin Harb] nous a informés, il a dit ; [Abu Mu'awiyah] nous a raconté de [Hajjaj] de [Abu Az Zubair] de [Thawus] de [Ibnu Abbas], il a dit : « Le Messager d'Allah, que la paix et les bénédictions d'Allah soient sur lui, a dit : L''umra est permise pour celui à qui elle a été donnée, et la ruqba est permise pour celui à qui elle a été donnée, et celui qui reprend son don est comme celui qui remange son vomi. »",
+      "de": "[Ahmad bin Harb] hat uns berichtet, er sagte; [Abu Mu'awiyah] hat uns erzählt von [Hajjaj] von [Abu Az Zubair] von [Thawus] von [Ibnu Abbas], er sagte: „Der Gesandte Allahs, Allahs Frieden und Segen seien auf ihm, sagte: 'Umra ist erlaubt für denjenigen, dem sie gegeben wurde, und Ruqba ist erlaubt für denjenigen, dem sie gegeben wurde, und wer seine Gabe zurücknimmt, ist wie einer, der sein Erbrochenes wieder isst.“",
+      "it": "[Ahmad bin Harb] ci ha informati, disse; [Abu Mu'awiyah] ci ha narrato da [Hajjaj] da [Abu Az Zubair] da [Thawus] da [Ibnu Abbas], disse: «Il Messaggero di Allah, la pace e le benedizioni di Allah siano su di lui, disse: L''umra è permessa per colui al quale è stata data, e la ruqba è permessa per colui al quale è stata data, e chi riprende il suo dono è come chi rimangia il suo vomito.»"
+    },
+    {
+      "number": 3651,
+      "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ قَالَ حَدَّثَنَا يَحْيَى قَالَ حَدَّثَنَا سُفْيَانُ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍ قَالَالْعُمْرَى وَالرُّقْبَى سَوَاءٌ",
+      "id": "Telah mengabarkan kepada kami [Muhammad bin Basysyar] berkata; telah menceritakan kepada kami [Yahya] berkata; telah menceritakan kepada kami [Sufyan] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] berkata, \"'Umra dan Ruqba adalah sama.\" ",
+      "en": "[Muhammad bin Basysyar] informed us, he said; [Yahya] narrated to us, he said; [Sufyan] narrated to us from [Abu Az Zubair] from [Thawus] from [Ibnu Abbas], he said, \"'Umra and Ruqba are the same.\"",
+      "ja": "[Muhammad bin Basysyar]が私たちに伝え、彼は言った。[Yahya]が私たちに語り、彼は言った。[Sufyan]が私たちに語った。[Abu Az Zubair]から[Thawus]から[Ibnu Abbas]から、彼は言った。「ウムラーとルクバーは同じである。」",
+      "ko": "[Muhammad bin Basysyar]가 우리에게 알려주었고, 그가 말했다. [Yahya]가 우리에게 전했고, 그가 말했다. [Sufyan]가 우리에게 전했는데, [Abu Az Zubair]로부터 [Thawus]로부터 [Ibnu Abbas]로부터, 그가 말했다. \"'움라와 루크바는 같다.\"",
+      "zh": "[Muhammad bin Basysyar]告诉我们，他说；[Yahya]讲述给我们，他说；[Sufyan]讲述给我们，从[Abu Az Zubair]从[Thawus]从[Ibnu Abbas]传来，他说：“'欧姆拉与鲁格巴是一样的。”",
+      "fr": "[Muhammad bin Basysyar] nous a informés, il a dit ; [Yahya] nous a raconté, il a dit ; [Sufyan] nous a raconté de [Abu Az Zubair] de [Thawus] de [Ibnu Abbas], il a dit : « L''umra et la ruqba sont la même chose. »",
+      "de": "[Muhammad bin Basysyar] hat uns berichtet, er sagte; [Yahya] hat uns erzählt, er sagte; [Sufyan] hat uns erzählt von [Abu Az Zubair] von [Thawus] von [Ibnu Abbas], er sagte: „'Umra und Ruqba sind gleich.“",
+      "it": "[Muhammad bin Basysyar] ci ha informati, disse; [Yahya] ci ha narrato, disse; [Sufyan] ci ha narrato da [Abu Az Zubair] da [Thawus] da [Ibnu Abbas], disse: «L''umra e la ruqba sono la stessa cosa.»"
+    },
+    {
+      "number": 3652,
+      "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ قَالَ حَدَّثَنَا يَعْلَى قَالَ حَدَّثَنَا سُفْيَانُ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍ قَالَلَا تَحِلُّ الرُّقْبَى وَلَا الْعُمْرَى فَمَنْ أُعْمِرَ شَيْئًا فَهُوَ لَهُ وَمَنْ أُرْقِبَ شَيْئًا فَهُوَ لَهُ",
+      "id": "Telah mengabarkan kepada kami [Ahmad bin Sulaiman] berkata; telah menceritakan kepada kami [Ya'la] berkata; telah menceritakan kepada kami [Sufyan] dari [Abu Az Zubair] dari [Thawus] dari [Ibnu Abbas] berkata, \"Tidak halal Ruqba dan 'Umra, barangsiapa yang diberi sesuatu dengan system 'Umra maka sesuatu tersebut menjadi miliknya. Dan barangsiapa diberi sesuatu dengan system Ruqba maka sesuatu tersebut adalah miliknya.\" ",
+      "en": "[Ahmad bin Sulaiman] informed us, he said; [Ya'la] narrated to us, he said; [Sufyan] narrated to us from [Abu Az Zubair] from [Thawus] from [Ibnu Abbas], he said, \"Ruqba and 'Umra are not lawful; whoever is given something under the 'Umra system, that thing becomes his property. And whoever is given something under the Ruqba system, that thing is his property.\"",
+      "ja": "[Ahmad bin Sulaiman]が私たちに伝え、彼は言った。[Ya'la]が私たちに語り、彼は言った。[Sufyan]が私たちに語った。[Abu Az Zubair]から[Thawus]から[Ibnu Abbas]から、彼は言った。「ルクバーとウムラーは合法ではない。ウムラーの方式で何かを与えられた者は、その物は彼の所有物となる。そしてルクバーの方式で何かを与えられた者は、その物は彼の所有物である。」",
+      "ko": "[Ahmad bin Sulaiman]가 우리에게 알려주었고, 그가 말했다. [Ya'la]가 우리에게 전했고, 그가 말했다. [Sufyan]가 우리에게 전했는데, [Abu Az Zubair]로부터 [Thawus]로부터 [Ibnu Abbas]로부터, 그가 말했다. \"루크바와 '움라는 합법이 아니다. '움라 방식으로 무언가를 받은 사람은, 그 물건은 그의 소유가 된다. 그리고 루크바 방식으로 무언가를 받은 사람은, 그 물건은 그의 소유이다.\"",
+      "zh": "[Ahmad bin Sulaiman]告诉我们，他说；[Ya'la]讲述给我们，他说；[Sufyan]讲述给我们，从[Abu Az Zubair]从[Thawus]从[Ibnu Abbas]传来，他说：“鲁格巴与'欧姆拉不是合法的；凡以'欧姆拉方式获赠某物者，该物成为他的财产。凡以鲁格巴方式获赠某物者，该物是他的财产。”",
+      "fr": "[Ahmad bin Sulaiman] nous a informés, il a dit ; [Ya'la] nous a raconté, il a dit ; [Sufyan] nous a raconté de [Abu Az Zubair] de [Thawus] de [Ibnu Abbas], il a dit : « La ruqba et l''umra ne sont pas licites ; quiconque reçoit quelque chose selon le système de l''umra, cette chose devient sa propriété. Et quiconque reçoit quelque chose selon le système de la ruqba, cette chose est sa propriété. »",
+      "de": "[Ahmad bin Sulaiman] hat uns berichtet, er sagte; [Ya'la] hat uns erzählt, er sagte; [Sufyan] hat uns erzählt von [Abu Az Zubair] von [Thawus] von [Ibnu Abbas], er sagte: „Ruqba und 'Umra sind nicht erlaubt; wem etwas im System der 'Umra gegeben wird, dessen Sache wird sein Eigentum. Und wem etwas im System der Ruqba gegeben wird, dessen Sache ist sein Eigentum.“",
+      "it": "[Ahmad bin Sulaiman] ci ha informati, disse; [Ya'la] ci ha narrato, disse; [Sufyan] ci ha narrato da [Abu Az Zubair] da [Thawus] da [Ibnu Abbas], disse: «La ruqba e l''umra non sono lecite; chiunque riceva qualcosa con il sistema dell''umra, quella cosa diventa sua proprietà. E chiunque riceva qualcosa con il sistema della ruqba, quella cosa è sua proprietà.»"
+    },
+    {
+      "number": 3653,
+      "arab": "أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ قَالَ حَدَّثَنَا حَجَّاجٌ عَنْ أَبِي الزُّبَيْرِ عَنْ طَاوُسٍ عَنْ ابْنِ عَبَّاسٍ قَالَلَا تَصْلُحُ الْعُمْرَى وَلَا الرُّقْبَى فَمَنْ أَعْمَرَ شَيْئًا أَوْ أَرْقَبَهُ فَإِنَّهُ لِمَنْ أُعْمِرَهُ وَأُرْقِبَهُ حَيَاتَهُ وَمَوْتَهُأَرْسَلَهُ حَنْظَلَةُ",
+      "id": "Telah mengabarkan kepada kami [Ahmad bin Sulaiman] berkata; telah menceritakan kepada kami [Muhammad bin Bisyr] berkata; telah menceritakan kepada kami [Hajjaj] dari [Abu Az Zubair] dari [Thawus] dari Ibnu Abbas berkata, \"Tidak layak 'Umra dan Ruqba, barangsiapa yang diberi sesuatu dengan system Umra atau Ruqba maka sesuatu tersebut milik orang yang diberi, disaat ia hidup dan matinya.\" Hadits tersebut dimursalkan oleh Hanzhalah. ",
+      "en": "[Ahmad bin Sulaiman] informed us, he said; [Muhammad bin Bisyr] narrated to us, he said; [Hajjaj] narrated to us from [Abu Az Zubair] from [Thawus] from Ibnu Abbas, he said, \"'Umra and Ruqba are not proper; whoever is given something under the Umra or Ruqba system, that thing belongs to the one who was given it, during his life and his death.\" This hadith was made mursal by Hanzhalah.",
+      "ja": "[Ahmad bin Sulaiman]が私たちに伝え、彼は言った。[Muhammad bin Bisyr]が私たちに語り、彼は言った。[Hajjaj]が私たちに語った。[Abu Az Zubair]から[Thawus]からIbnu Abbasから、彼は言った。「ウムラーとルクバーはふさわしくない。ウムラーまたはルクバーの方式で何かを与えられた者は、その物は、彼の生前も死後も、与えられた者のものである。」このハディースはHanzhalahによってムルサルとされた。",
+      "ko": "[Ahmad bin Sulaiman]가 우리에게 알려주었고, 그가 말했다. [Muhammad bin Bisyr]가 우리에게 전했고, 그가 말했다. [Hajjaj]가 우리에게 전했는데, [Abu Az Zubair]로부터 [Thawus]로부터 Ibnu Abbas로부터, 그가 말했다. \"'움라와 루크바는 적절하지 않다. '움라나 루크바 방식으로 무언가를 받은 사람은, 그 물건은 그가 살아 있을 때나 죽은 뒤나 받은 사람의 것이다.\" 이 하디스는 Hanzhalah에 의해 무르살이 되었다.",
+      "zh": "[Ahmad bin Sulaiman]告诉我们，他说；[Muhammad bin Bisyr]讲述给我们，他说；[Hajjaj]讲述给我们，从[Abu Az Zubair]从[Thawus]从Ibnu Abbas传来，他说：“'欧姆拉与鲁格巴是不妥当的；凡以欧姆拉或鲁格巴方式获赠某物者，该物在其生前与死后都归被赠予者所有。”这段圣训被Hanzhalah定为穆尔萨勒。",
+      "fr": "[Ahmad bin Sulaiman] nous a informés, il a dit ; [Muhammad bin Bisyr] nous a raconté, il a dit ; [Hajjaj] nous a raconté de [Abu Az Zubair] de [Thawus] de Ibnu Abbas, il a dit : « L''umra et la ruqba ne conviennent pas ; quiconque reçoit quelque chose selon le système de l'umra ou de la ruqba, cette chose appartient à celui à qui elle a été donnée, de son vivant et à sa mort. » Ce hadith a été rendu mursal par Hanzhalah.",
+      "de": "[Ahmad bin Sulaiman] hat uns berichtet, er sagte; [Muhammad bin Bisyr] hat uns erzählt, er sagte; [Hajjaj] hat uns erzählt von [Abu Az Zubair] von [Thawus] von Ibnu Abbas, er sagte: „'Umra und Ruqba sind nicht angemessen; wem etwas im System der Umra oder Ruqba gegeben wird, dessen Sache gehört demjenigen, dem sie gegeben wurde, zu seinen Lebzeiten und bei seinem Tod.“ Dieser Hadith wurde von Hanzhalah mursal gemacht.",
+      "it": "[Ahmad bin Sulaiman] ci ha informati, disse; [Muhammad bin Bisyr] ci ha narrato, disse; [Hajjaj] ci ha narrato da [Abu Az Zubair] da [Thawus] da Ibnu Abbas, disse: «L''umra e la ruqba non sono appropriate; chiunque riceva qualcosa con il sistema dell'umra o della ruqba, quella cosa appartiene a colui al quale è stata data, durante la sua vita e alla sua morte.» Questo hadith è stato reso mursal da Hanzhalah."
+    },
+    {
+      "number": 3654,
+      "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ حَاتِمٍ قَالَ أَنْبَأَنَا حِبَّانُ قَالَ حَدَّثَنَا عَبْدُ اللَّهِ عَنْ حَنْظَلَةَ أَنَّهُ سَمِعَ طَاوُسًا يَقُولُقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا تَحِلُّ الرُّقْبَى فَمَنْ أُرْقِبَ رُقْبَى فَهُوَ سَبِيلُ الْمِيرَاثِ",
+      "id": "Telah mengabarkan kepada kami [Muhammad bin Hatim] berkata; telah memberitakan kepada kami [Hibban] berkata; telah menceritakan kepada kami [Abdullah] dari [Hanzhalah] bahwa ia telah mendengar [Thawus] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"Tidak halal Ruqba, maka barangsiapa yang diberi dengan system ruqba maka itu adalah jalan warisan.\" ",
+      "en": "[Muhammad bin Hatim] informed us, he said; [Hibban] informed us, he said; [Abdullah] narrated to us from [Hanzhalah], that he heard [Thawus] say, \"The Messenger of Allah, peace and blessings of Allah be upon him, said: 'Ruqba is not lawful, so whoever is given something under the ruqba system, it is a path of inheritance.'\"",
+      "ja": "[Muhammad bin Hatim]が私たちに伝え、彼は言った。[Hibban]が私たちに伝え、彼は言った。[Abdullah]が私たちに語った。[Hanzhalah]から、彼が[Thawus]が言うのを聞いた。「アッラーの使者（アッラーの平安と祝福あれ）は言った。『ルクバーは合法ではない。だからルクバーの方式で何かを与えられた者は、それは相続の道である。』」",
+      "ko": "[Muhammad bin Hatim]가 우리에게 알려주었고, 그가 말했다. [Hibban]가 우리에게 알려주었고, 그가 말했다. [Abdullah]가 우리에게 전했는데, [Hanzhalah]로부터, 그가 [Thawus]가 말하는 것을 들었다. \"알라의 사자(알라의 평화와 축복이 그에게 있기를)가 말했다. '루크바는 합법이 아니다. 그러므로 루크바 방식으로 무언가를 받은 사람은, 그것은 상속의 길이다.'\"",
+      "zh": "[Muhammad bin Hatim]告诉我们，他说；[Hibban]告诉我们，他说；[Abdullah]讲述给我们，从[Hanzhalah]传来，他听见[Thawus]说：“真主的使者（愿真主赐他平安与祝福）说：'鲁格巴不是合法的，所以凡以鲁格巴方式获赠某物者，它就是一条继承之路。'”",
+      "fr": "[Muhammad bin Hatim] nous a informés, il a dit ; [Hibban] nous a informés, il a dit ; [Abdullah] nous a raconté de [Hanzhalah], qu'il a entendu [Thawus] dire : « Le Messager d'Allah, que la paix et les bénédictions d'Allah soient sur lui, a dit : La ruqba n'est pas licite, donc quiconque reçoit quelque chose selon le système de la ruqba, c'est une voie d'héritage. »",
+      "de": "[Muhammad bin Hatim] hat uns berichtet, er sagte; [Hibban] hat uns berichtet, er sagte; [Abdullah] hat uns erzählt von [Hanzhalah], dass er [Thawus] sagen hörte: „Der Gesandte Allahs, Allahs Frieden und Segen seien auf ihm, sagte: ‚Ruqba ist nicht erlaubt, also wem etwas im System der Ruqba gegeben wird, das ist ein Weg der Erbschaft.'“",
+      "it": "[Muhammad bin Hatim] ci ha informati, disse; [Hibban] ci ha informati, disse; [Abdullah] ci ha narrato da [Hanzhalah], che egli udì [Thawus] dire: «Il Messaggero di Allah, la pace e le benedizioni di Allah siano su di lui, disse: La ruqba non è lecita, quindi chiunque riceva qualcosa con il sistema della ruqba, essa è una via di eredità.»"
+    },
+    {
+      "number": 3655,
+      "arab": "أَخْبَرَنِي عَبْدَةُ بْنُ عَبْدِ الرَّحِيمِ عَنْ وَكِيعٍ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ أَبِي نَجِيحٍ عَنْ طَاوُسٍ عَنْ زَيْدِ بْنِ ثَابِتٍ قَالَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعُمْرَى مِيرَاثٌ",
+      "id": "Telah mengabarkan kepada kami ['Abdah bin Abdurrahim] dari [Waki'] berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Abu Najih] dari [Thawus] dari [Zaid bin Tsabit] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"'Umra adalah warisan.\" ",
+      "en": "['Abdah bin Abdurrahim] informed us from [Waki'], he said; [Sufyan] narrated to us from [Ibnu Abu Najih] from [Thawus] from [Zaid bin Tsabit], he said, \"The Messenger of Allah, peace and blessings of Allah be upon him, said: ''Umra is inheritance.'\"",
+      "ja": "['Abdah bin Abdurrahim]が私たちに伝え、[Waki']から、彼は言った。[Sufyan]が私たちに語った。[Ibnu Abu Najih]から[Thawus]から[Zaid bin Tsabit]から、彼は言った。「アッラーの使者（アッラーの平安と祝福あれ）は言った。『ウムラーは相続である。』」",
+      "ko": "['Abdah bin Abdurrahim]가 우리에게 알려주었는데, [Waki']로부터, 그가 말했다. [Sufyan]가 우리에게 전했는데, [Ibnu Abu Najih]로부터 [Thawus]로부터 [Zaid bin Tsabit]로부터, 그가 말했다. \"알라의 사자(알라의 평화와 축복이 그에게 있기를)가 말했다. ''움라는 상속이다.'\"",
+      "zh": "['Abdah bin Abdurrahim]告诉我们，从[Waki']传来，他说；[Sufyan]讲述给我们，从[Ibnu Abu Najih]从[Thawus]从[Zaid bin Tsabit]传来，他说：“真主的使者（愿真主赐他平安与祝福）说：''欧姆拉是继承。'”",
+      "fr": "['Abdah bin Abdurrahim] nous a informés de [Waki'], il a dit ; [Sufyan] nous a raconté de [Ibnu Abu Najih] de [Thawus] de [Zaid bin Tsabit], il a dit : « Le Messager d'Allah, que la paix et les bénédictions d'Allah soient sur lui, a dit : L''umra est un héritage. »",
+      "de": "['Abdah bin Abdurrahim] hat uns berichtet von [Waki'], er sagte; [Sufyan] hat uns erzählt von [Ibnu Abu Najih] von [Thawus] von [Zaid bin Tsabit], er sagte: „Der Gesandte Allahs, Allahs Frieden und Segen seien auf ihm, sagte: ‚'Umra ist Erbschaft.'“",
+      "it": "['Abdah bin Abdurrahim] ci ha informati da [Waki'], disse; [Sufyan] ci ha narrato da [Ibnu Abu Najih] da [Thawus] da [Zaid bin Tsabit], disse: «Il Messaggero di Allah, la pace e le benedizioni di Allah siano su di lui, disse: L''umra è eredità.»"
+    },
+    {
+      "number": 3656,
+      "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ يَزِيدَ قَالَ حَدَّثَنَا سُفْيَانُ عَنْ ابْنِ طَاوُسٍ عَنْ أَبِيهِ عَنْ حُجْرٍ الْمَدَرِيِّ عَنْ زَيْدٍ قَالَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعُمْرَى لِلْوَارِثِ",
+      "id": "Telah mengabarkan kepada kami [Muhammad bin Abdullah bin Yazid] berkata; telah menceritakan kepada kami [Sufyan] dari [Ibnu Thawus] dari [ayahnya] dari [Hujr Al Madari] dari [Zaid] berkata, \"Rasulullah shallallahu 'alaihi wasallam bersabda: \"'Umra adalah untuk pewaris.\" ",
+      "en": "[Muhammad bin Abdullah bin Yazid] informed us, he said; [Sufyan] narrated to us from [Ibnu Thawus] from [ayahnya] from [Hujr Al Madari] from [Zaid], he said, \"The Messenger of Allah, peace and blessings of Allah be upon him, said: ''Umra is for the heir.'\"",
+      "ja": "[Muhammad bin Abdullah bin Yazid]が私たちに伝え、彼は言った。[Sufyan]が私たちに語った。[Ibnu Thawus]から[ayahnya]から[Hujr Al Madari]から[Zaid]から、彼は言った。「アッラーの使者（アッラーの平安と祝福あれ）は言った。『ウムラーは相続人のものである。』」",
+      "ko": "[Muhammad bin Abdullah bin Yazid]가 우리에게 알려주었고, 그가 말했다. [Sufyan]가 우리에게 전했는데, [Ibnu Thawus]로부터 [ayahnya]로부터 [Hujr Al Madari]로부터 [Zaid]로부터, 그가 말했다. \"알라의 사자(알라의 평화와 축복이 그에게 있기를)가 말했다. ''움라는 상속인의 것이다.'\"",
+      "zh": "[Muhammad bin Abdullah bin Yazid]告诉我们，他说；[Sufyan]讲述给我们，从[Ibnu Thawus]从[ayahnya]从[Hujr Al Madari]从[Zaid]传来，他说：“真主的使者（愿真主赐他平安与祝福）说：''欧姆拉归继承人所有。'”",
+      "fr": "[Muhammad bin Abdullah bin Yazid] nous a informés, il a dit ; [Sufyan] nous a raconté de [Ibnu Thawus] de [ayahnya] de [Hujr Al Madari] de [Zaid], il a dit : « Le Messager d'Allah, que la paix et les bénédictions d'Allah soient sur lui, a dit : L''umra est pour l'héritier. »",
+      "de": "[Muhammad bin Abdullah bin Yazid] hat uns berichtet, er sagte; [Sufyan] hat uns erzählt von [Ibnu Thawus] von [ayahnya] von [Hujr Al Madari] von [Zaid], er sagte: „Der Gesandte Allahs, Allahs Frieden und Segen seien auf ihm, sagte: ‚'Umra ist für den Erben.'“",
+      "it": "[Muhammad bin Abdullah bin Yazid] ci ha informati, disse; [Sufyan] ci ha narrato da [Ibnu Thawus] da [ayahnya] da [Hujr Al Madari] da [Zaid], disse: «Il Messaggero di Allah, la pace e le benedizioni di Allah siano su di lui, disse: L''umra è per l'erede.»"
+    },
+    {
+      "number": 3657,
+      "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عُبَيْدٍ قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ عَنْ مَعْمَرٍ عَنْ ابْنِ طَاوُسٍ عَنْ أَبِيهِ عَنْ حُجْرٍ الْمَدَرِيِّ عَنْ زَيْدِ بْنِ ثَابِتٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْعُمْرَى جَائِزَةٌ",
+      "id": "Telah mengabarkan kepada kami Muhammad bin 'Ubaid berkata: telah menceritakan kepada kami Abdullah bin Al Mubarak dari Ma'mar dari Ibnu Thawus dari ayahnya dari Hujr Al Madari dari Zaid bin Tsabit dari Nabi shallallahu 'alaihi wa sallam, beliau bersabda: \"'Umra adalah boleh.\"",
+      "en": "Muhammad bin 'Ubaid informed us, he said: Abdullah bin Al Mubarak narrated to us from Ma'mar from Ibnu Thawus from ayahnya from Hujr Al Madari from Zaid bin Tsabit from the Prophet, peace and blessings of Allah be upon him, he said: \"'Umra is permissible.\"",
+      "ja": "Muhammad bin 'Ubaidが私たちに伝え、彼は言った。Abdullah bin Al Mubarakが私たちに語った。Ma'marからIbnu ThawusからayahnyaからHujr Al MadariからZaid bin Tsabitから預言者（アッラーの平安と祝福あれ）から、彼は言った。「ウムラーは許される。」",
+      "ko": "Muhammad bin 'Ubaid가 우리에게 알려주었고, 그가 말했다. Abdullah bin Al Mubarak가 우리에게 전했는데, Ma'mar로부터 Ibnu Thawus로부터 ayahnya로부터 Hujr Al Madari로부터 Zaid bin Tsabit로부터 예언자(알라의 평화와 축복이 그에게 있기를)로부터, 그가 말했다. \"'움라는 허용된다.\"",
+      "zh": "Muhammad bin 'Ubaid告诉我们，他说：Abdullah bin Al Mubarak讲述给我们，从Ma'mar从Ibnu Thawus从ayahnya从Hujr Al Madari从Zaid bin Tsabit从先知（愿真主赐他平安与祝福）传来，他说：“'欧姆拉是允许的。”",
+      "fr": "Muhammad bin 'Ubaid nous a informés, il a dit : Abdullah bin Al Mubarak nous a raconté de Ma'mar de Ibnu Thawus de ayahnya de Hujr Al Madari de Zaid bin Tsabit du Prophète, que la paix et les bénédictions d'Allah soient sur lui, il a dit : « L''umra est permise. »",
+      "de": "Muhammad bin 'Ubaid hat uns berichtet, er sagte: Abdullah bin Al Mubarak hat uns erzählt von Ma'mar von Ibnu Thawus von ayahnya von Hujr Al Madari von Zaid bin Tsabit vom Propheten, Allahs Frieden und Segen seien auf ihm, er sagte: „'Umra ist erlaubt.“",
+      "it": "Muhammad bin 'Ubaid ci ha informati, disse: Abdullah bin Al Mubarak ci ha narrato da Ma'mar da Ibnu Thawus da ayahnya da Hujr Al Madari da Zaid bin Tsabit dal Profeta, la pace e le benedizioni di Allah siano su di lui, disse: «L''umra è permessa.»"
+    },
+    {
+      "number": 3658,
+      "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ عُبَيْدٍ عَنْ ابْنِ الْمُبَارَكِ عَنْ مَعْمَرٍ عَنْ عَمْرِو بْنِ دِينَارٍ عَنْ طَاوُسٍ عَنْ زَيْدِ بْنِ ثَابِتٍعَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْعُمْرَى لِلْوَارِثِ",
+      "id": "Telah mengabarkan kepada kami [Muhammad bin 'Ubaid] dari [Ibnu Al Mubarak] dari [Ma'mar] dari ['Amru bin Dinar] dari [Thawus] dari [Zaid bin Tsabit] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"'Umra adalah untuk pewaris.\" ",
+      "en": "[Muhammad bin 'Ubaid] informed us from [Ibnu Al Mubarak] from [Ma'mar] from ['Amru bin Dinar] from [Thawus] from [Zaid bin Tsabit] from the Prophet, peace and blessings of Allah be upon him, he said: \"'Umra is for the heir.\"",
+      "ja": "[Muhammad bin 'Ubaid]が私たちに伝え、[Ibnu Al Mubarak]から[Ma'mar]から['Amru bin Dinar]から[Thawus]から[Zaid bin Tsabit]から預言者（アッラーの平安と祝福あれ）から、彼は言った。「ウムラーは相続人のものである。」",
+      "ko": "[Muhammad bin 'Ubaid]가 우리에게 알려주었는데, [Ibnu Al Mubarak]로부터 [Ma'mar]로부터 ['Amru bin Dinar]로부터 [Thawus]로부터 [Zaid bin Tsabit]로부터 예언자(알라의 평화와 축복이 그에게 있기를)로부터, 그가 말했다. \"'움라는 상속인의 것이다.\"",
+      "zh": "[Muhammad bin 'Ubaid]告诉我们，从[Ibnu Al Mubarak]从[Ma'mar]从['Amru bin Dinar]从[Thawus]从[Zaid bin Tsabit]从先知（愿真主赐他平安与祝福）传来，他说：“'欧姆拉归继承人所有。”",
+      "fr": "[Muhammad bin 'Ubaid] nous a informés de [Ibnu Al Mubarak] de [Ma'mar] de ['Amru bin Dinar] de [Thawus] de [Zaid bin Tsabit] du Prophète, que la paix et les bénédictions d'Allah soient sur lui, il a dit : « L''umra est pour l'héritier. »",
+      "de": "[Muhammad bin 'Ubaid] hat uns berichtet von [Ibnu Al Mubarak] von [Ma'mar] von ['Amru bin Dinar] von [Thawus] von [Zaid bin Tsabit] vom Propheten, Allahs Frieden und Segen seien auf ihm, er sagte: „'Umra ist für den Erben.“",
+      "it": "[Muhammad bin 'Ubaid] ci ha informati da [Ibnu Al Mubarak] da [Ma'mar] da ['Amru bin Dinar] da [Thawus] da [Zaid bin Tsabit] dal Profeta, la pace e le benedizioni di Allah siano su di lui, disse: «L''umra è per l'erede.»"
+    },
+    {
+      "number": 3659,
+      "arab": "أَخْبَرَنَا مُحَمَّدُ بْنُ حَاتِمٍ قَالَ أَنْبَأَنَا حِبَّانُ قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ عَنْ مَعْمَرٍ قَالَ سَمِعْتُ عَمْرَو بْنَ دِينَارٍ يُحَدِّثُ عَنْ طَاوُسٍ عَنْ حُجْرٍ الْمَدَرِيِّ عَنْ زَيْدِ بْنِ ثَابِتٍأَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْعُمْرَى لِلْوَارِثِ وَاللَّهُ أَعْلَمُ",
+      "id": "Telah mengabarkan kepada kami [Muhammad bin Hatim] berkata; telah memberitakan kepada kami [Hibban] berkata; telah memberitakan kepada kami [Abdullah] dari [Ma'mar] berkata; aku mendengar ['Amru bin Dinar] menceritakan dari [Thawus] dari [Hujr Al Madari] dari [Zaid bin Tsabit], bahwa Rasulullah shallallahu 'alaihi wasallam bersabda: \"'Umra adalah untuk pewaris.\" Wallahu a'lam. ",
+      "en": "[Muhammad bin Hatim] informed us, he said; [Hibban] informed us, he said; [Abdullah] informed us from [Ma'mar], he said; I heard ['Amru bin Dinar] narrating from [Thawus] from [Hujr Al Madari] from [Zaid bin Tsabit], that the Messenger of Allah, peace and blessings of Allah be upon him, said: \"'Umra is for the heir.\" Allah knows best.",
+      "ja": "[Muhammad bin Hatim]が私たちに伝え、彼は言った。[Hibban]が私たちに伝え、彼は言った。[Abdullah]が私たちに伝え、[Ma'mar]から、彼は言った。私は['Amru bin Dinar]が[Thawus]から[Hujr Al Madari]から[Zaid bin Tsabit]から語るのを聞いた。アッラーの使者（アッラーの平安と祝福あれ）が言った。「ウムラーは相続人のものである。」アッラーが最もよく知っておられる。",
+      "ko": "[Muhammad bin Hatim]가 우리에게 알려주었고, 그가 말했다. [Hibban]가 우리에게 알려주었고, 그가 말했다. [Abdullah]가 우리에게 알려주었는데, [Ma'mar]로부터, 그가 말했다. 나는 ['Amru bin Dinar]가 [Thawus]로부터 [Hujr Al Madari]로부터 [Zaid bin Tsabit]로부터 전하는 것을 들었다. 알라의 사자(알라의 평화와 축복이 그에게 있기를)가 말했다. \"'움라는 상속인의 것이다.\" 알라께서 가장 잘 아신다.",
+      "zh": "[Muhammad bin Hatim]告诉我们，他说；[Hibban]告诉我们，他说；[Abdullah]告诉我们，从[Ma'mar]传来，他说；我听见['Amru bin Dinar]从[Thawus]从[Hujr Al Madari]从[Zaid bin Tsabit]讲述，真主的使者（愿真主赐他平安与祝福）说：“'欧姆拉归继承人所有。”真主最知晓。",
+      "fr": "[Muhammad bin Hatim] nous a informés, il a dit ; [Hibban] nous a informés, il a dit ; [Abdullah] nous a informés de [Ma'mar], il a dit ; j'ai entendu ['Amru bin Dinar] raconter de [Thawus] de [Hujr Al Madari] de [Zaid bin Tsabit], que le Messager d'Allah, que la paix et les bénédictions d'Allah soient sur lui, a dit : « L''umra est pour l'héritier. » Allah sait le mieux.",
+      "de": "[Muhammad bin Hatim] hat uns berichtet, er sagte; [Hibban] hat uns berichtet, er sagte; [Abdullah] hat uns berichtet von [Ma'mar], er sagte; ich hörte ['Amru bin Dinar] erzählen von [Thawus] von [Hujr Al Madari] von [Zaid bin Tsabit], dass der Gesandte Allahs, Allahs Frieden und Segen seien auf ihm, sagte: „'Umra ist für den Erben.“ Allah weiß es am besten.",
+      "it": "[Muhammad bin Hatim] ci ha informati, disse; [Hibban] ci ha informati, disse; [Abdullah] ci ha informati da [Ma'mar], disse; udii ['Amru bin Dinar] narrare da [Thawus] da [Hujr Al Madari] da [Zaid bin Tsabit], che il Messaggero di Allah, la pace e le benedizioni di Allah siano su di lui, disse: «L''umra è per l'erede.» Allah sa meglio."
+    }
   ]
 }
